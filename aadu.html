@@ -1,0 +1,1682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Aaishu Bachha ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --bg: #100b18;
+    --card: #1c1223;
+    --rose: #f0a8c4;
+    --rose-dark: #c66b91;
+    --gold: #e9d0a0;
+    --white: #fff7fb;
+    --muted: #c9b8c9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+button, a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button {
+    font-family: inherit;
+}
+
+section {
+    min-height: 100vh;
+    padding: 110px 8%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.section-content {
+    max-width: 950px;
+    width: 100%;
+    text-align: center;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 5vw, 55px);
+    color: var(--rose);
+    margin-bottom: 25px;
+}
+
+.section-text {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 2;
+    max-width: 750px;
+    margin: auto;
+}
+
+.eyebrow {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 11px;
+    margin-bottom: 20px;
+}
+
+/* GENERAL BUTTON */
+
+.btn {
+    display: inline-block;
+    border: 1px solid var(--rose);
+    background: linear-gradient(135deg, var(--rose), var(--rose-dark));
+    color: #24101b;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 40px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: .35s ease;
+    box-shadow: 0 5px 20px #f0a8c422;
+}
+
+.btn:hover {
+    transform: translateY(-5px) scale(1.04);
+    box-shadow: 0 12px 35px #f0a8c466;
+}
+
+/* INTRO SCREEN */
+
+.love-intro {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background:
+        radial-gradient(ellipse at top, #492338 0%, transparent 55%),
+        linear-gradient(135deg, #100b18, #241322);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    overflow-y: auto;
+    text-align: center;
+    transition: opacity 1s ease, visibility 1s ease;
+}
+
+.love-intro.hide {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.intro-content {
+    max-width: 680px;
+    width: 100%;
+    padding: 35px 15px;
+    animation: introAppear 1.2s ease;
+}
+
+@keyframes introAppear {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.rose {
+    font-size: 100px;
+    display: inline-block;
+    filter: drop-shadow(0 0 20px #ff719c66);
+    animation: roseFloat 3s ease-in-out infinite;
+    transition: .4s;
+}
+
+.rose:hover {
+    transform: rotate(-12deg) scale(1.2);
+    filter: drop-shadow(0 0 35px #ff719c);
+}
+
+@keyframes roseFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+.intro-small {
+    color: var(--gold);
+    letter-spacing: 5px;
+    font-size: 11px;
+    margin: 22px 0;
+}
+
+.intro-title {
+    font-family: 'Playfair Display', serif;
+    color: var(--rose);
+    font-size: clamp(35px, 6vw, 55px);
+    margin-bottom: 20px;
+}
+
+.intro-description {
+    color: var(--muted);
+    line-height: 1.9;
+    margin: auto;
+    max-width: 500px;
+}
+
+.intro-question {
+    color: var(--white);
+    font-family: 'Playfair Display', serif;
+    margin-top: 35px;
+    font-size: 25px;
+}
+
+.intro-btn {
+    background: linear-gradient(135deg, #f0a8c4, #c66b91);
+    color: #24101b;
+    border: none;
+    border-radius: 40px;
+    padding: 15px 30px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: .35s ease;
+    box-shadow: 0 5px 25px #f0a8c433;
+}
+
+.intro-btn:hover {
+    transform: translateY(-5px) scale(1.07);
+    box-shadow: 0 12px 40px #f0a8c477;
+    letter-spacing: 1px;
+}
+
+.love-story {
+    display: none;
+    margin-top: 35px;
+    animation: storyAppear 1s ease;
+}
+
+.love-story.show {
+    display: block;
+}
+
+@keyframes storyAppear {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.love-story h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--rose);
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.love-story p {
+    color: #eadde4;
+    line-height: 2;
+    margin: 17px 0;
+}
+
+.love-story h3 {
+    color: var(--rose);
+    font-family: 'Playfair Display', serif;
+    line-height: 1.7;
+    margin-top: 25px;
+}
+
+/* NAVIGATION */
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    background: #100b18dd;
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid #ffffff0c;
+}
+
+.logo {
+    color: var(--rose);
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 13px;
+    transition: .3s;
+    position: relative;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--rose);
+    transition: .3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--rose);
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 100%;
+}
+
+.menu-toggle {
+    display: none;
+    border: 0;
+    background: transparent;
+    color: var(--rose);
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* HOME */
+
+#home {
+    background:
+        radial-gradient(ellipse at center, #392034 0%, transparent 65%),
+        var(--bg);
+}
+
+.hero-content {
+    text-align: center;
+}
+
+.hero-heart {
+    font-size: 60px;
+    display: inline-block;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 8vw, 85px);
+    color: var(--rose);
+    margin: 20px 0;
+}
+
+.hero-content p {
+    color: var(--muted);
+    line-height: 2;
+    font-size: 17px;
+}
+
+/* LETTER */
+
+#letter {
+    background: #160e1c;
+}
+
+.letter-card {
+    background: linear-gradient(145deg, #28182a, #1b1121);
+    border: 1px solid #f0a8c433;
+    padding: clamp(25px, 5vw, 55px);
+    border-radius: 25px;
+    max-width: 750px;
+    margin: auto;
+    box-shadow: 0 20px 60px #0003;
+    transition: .4s;
+}
+
+.letter-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--rose);
+    box-shadow: 0 20px 60px #f0a8c41a;
+}
+
+.letter-card p {
+    color: var(--muted);
+    line-height: 2;
+    margin: 15px 0;
+}
+
+/* STORY */
+
+#story {
+    background:
+        radial-gradient(circle at bottom right, #392034, transparent 50%),
+        var(--bg);
+}
+
+.timeline {
+    max-width: 700px;
+    margin: 40px auto 0;
+    text-align: left;
+}
+
+.timeline-item {
+    border-left: 2px solid var(--rose-dark);
+    padding: 5px 0 30px 25px;
+    position: relative;
+    transition: .3s;
+}
+
+.timeline-item::before {
+    content: "❤";
+    position: absolute;
+    left: -12px;
+    top: 0;
+    color: var(--rose);
+    background: var(--bg);
+    padding: 2px;
+}
+
+.timeline-item:hover {
+    transform: translateX(10px);
+}
+
+.timeline-item h3 {
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.timeline-item p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+/* MEMORIES / PHOTO BOOK */
+
+#memories {
+    background: #160e1c;
+    overflow: hidden;
+}
+
+.book-area {
+    perspective: 1500px;
+    margin: 35px auto;
+    max-width: 560px;
+    width: 100%;
+}
+
+.photo-book {
+    min-height: 430px;
+    background: linear-gradient(135deg, #ead0a9, #b78361);
+    padding: 14px;
+    border-radius: 8px 18px 18px 8px;
+    box-shadow: 0 25px 70px #0008;
+    position: relative;
+    transition: transform .7s;
+    transform-style: preserve-3d;
+}
+
+.photo-book:hover {
+    transform: rotateY(-3deg) translateY(-5px);
+}
+
+.book-cover {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    background: linear-gradient(135deg, #6b354e, #321b32);
+    border: 3px solid #e9d0a0;
+    border-radius: 8px 18px 18px 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    cursor: pointer;
+    transition: transform 1s ease;
+    transform-origin: left;
+    backface-visibility: hidden;
+}
+
+.book-cover.open {
+    transform: rotateY(-160deg);
+    pointer-events: none;
+}
+
+.book-cover h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold);
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.book-cover p {
+    color: #f5dce8;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.book-cover span {
+    font-size: 55px;
+    margin-bottom: 20px;
+    animation: heartbeat 1.5s infinite;
+}
+
+.book-page {
+    min-height: 400px;
+    background: #fffafc;
+    color: #321b32;
+    padding: 20px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.book-photo {
+    width: 100%;
+    height: auto;
+    max-height: 65vh;
+    object-fit: contain;
+    display: block;
+    border: 7px solid white;
+    box-shadow: 0 5px 20px #0002;
+    border-radius: 3px;
+    transition: .4s;
+}
+
+.book-photo:hover {
+    transform: scale(1.025) rotate(-1deg);
+}
+
+.photo-caption {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.book-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.book-controls button {
+    border: 1px solid var(--rose);
+    color: var(--rose);
+    background: transparent;
+    padding: 12px 22px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.book-controls button:hover {
+    background: var(--rose);
+    color: #24101b;
+    transform: translateY(-3px);
+}
+
+.page-number {
+    color: var(--gold);
+    font-size: 13px;
+}
+
+/* REASONS */
+
+#reasons {
+    background:
+        radial-gradient(circle at top left, #392034, transparent 50%),
+        var(--bg);
+}
+
+.reasons-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.reason-card {
+    background: #211529;
+    padding: 35px;
+    border: 1px solid #f0a8c422;
+    border-radius: 20px;
+    transition: .4s;
+}
+
+.reason-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    border-color: var(--rose);
+    box-shadow: 0 15px 40px #f0a8c422;
+}
+
+.reason-card span {
+    font-size: 35px;
+}
+
+.reason-card h3 {
+    color: var(--rose);
+    font-family: 'Playfair Display', serif;
+    margin: 15px 0;
+}
+
+.reason-card p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+/* WISHES */
+
+#wishes {
+    background: #160e1c;
+}
+
+.wish-box {
+    max-width: 750px;
+    margin: auto;
+    background: linear-gradient(145deg, #28182a, #1b1121);
+    border: 1px solid #f0a8c433;
+    border-radius: 25px;
+    padding: 45px;
+    box-shadow: 0 20px 60px #0003;
+}
+
+.wish-box p {
+    color: var(--muted);
+    line-height: 2;
+    margin: 15px 0;
+}
+
+/* FINAL */
+
+#final {
+    background:
+        radial-gradient(circle at center, #392034, transparent 65%),
+        var(--bg);
+}
+
+.final-heart {
+    font-size: 65px;
+    margin-bottom: 20px;
+    animation: heartbeat 1.5s infinite;
+}
+
+.final-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 8vw, 75px);
+    color: var(--rose);
+    margin-bottom: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #0c0812;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* BACKGROUND STARS */
+
+#stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+    overflow: hidden;
+}
+
+.star {
+    position: absolute;
+    background: #fff;
+    border-radius: 50%;
+    opacity: .6;
+    animation: twinkle 3s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+    0%, 100% { opacity: .15; transform: scale(.7); }
+    50% { opacity: .8; transform: scale(1.3); }
+}
+
+/* SCROLL REVEAL */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* CELEBRATION PARTICLES */
+
+.particle {
+    position: fixed;
+    z-index: 10000;
+    pointer-events: none;
+    font-size: 25px;
+    animation: particleFly 2s ease-out forwards;
+}
+
+@keyframes particleFly {
+    from {
+        opacity: 1;
+        transform: translateY(0) scale(.5) rotate(0deg);
+    }
+    to {
+        opacity: 0;
+        transform: translateY(-220px) scale(1.5) rotate(40deg);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width: 760px) {
+
+    nav {
+        padding: 15px 6%;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: #160e1c;
+        padding: 25px;
+        flex-direction: column;
+        align-items: center;
+        gap: 22px;
+        border-bottom: 1px solid #f0a8c433;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    section {
+        padding: 100px 7%;
+    }
+
+    .reasons-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-book {
+        min-height: 350px;
+    }
+
+    .book-page {
+        min-height: 320px;
+    }
+
+    .book-photo {
+        height: auto;
+        max-height: 60vh;
+        object-fit: contain;
+    }
+
+    .book-cover h2 {
+        font-size: 28px;
+    }
+
+    .intro-content {
+        padding: 25px 5px;
+    }
+
+    .rose {
+        font-size: 75px;
+    }
+
+    .love-story p {
+        font-size: 14px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div id="stars"></div>
+
+<!-- ROMANTIC INTRO -->
+
+<div id="loveIntro" class="love-intro">
+    <div class="intro-content">
+
+        <div class="rose">🌹</div>
+
+        <p class="intro-small">A LITTLE SOMETHING FOR YOU</p>
+
+        <h1 class="intro-title">My Dearest Aaishu Bachha ❤️</h1>
+
+        <p class="intro-description">
+            Before you enter this little world,
+            I have something special to tell you.
+            A little story about the person who means so much to me.
+        </p>
+
+        <h2 class="intro-question">Will you accept this rose? 🌹</h2>
+
+        <button class="intro-btn" id="acceptRose">
+            Yes, I'll accept it ❤️
+        </button>
+
+        <div class="love-story" id="loveStory">
+
+            <h2>Our Beautiful Beginning ❤️</h2>
+
+            <p>
+                Do you remember 29th Ashar 2081?
+            </p>
+
+            <p>
+                That was the day I first saw you.
+                You were wearing a one-piece dress and a coat.
+                I still remember that beautiful moment.
+                Honestly, it was love at first sight for me.
+            </p>
+
+            <p>
+                And then came 2nd Bhadra 2081 —
+                the day we finally became us.
+                A date that will always remain special in my heart.
+            </p>
+
+            <p>
+                Ever since then, my love for you has only
+                grown stronger and deeper.
+                Every conversation, every smile and every
+                little moment has made you more special to me.
+            </p>
+
+            <p>
+                I don't know everything about tomorrow,
+                but I know that I want to keep choosing you,
+                caring for you and making beautiful memories
+                with you.
+            </p>
+
+            <p>
+                I loved you then, I love you today,
+                and I'll love you more and more forever. ❤️
+            </p>
+
+            <h3>Our Story Begins... ✨</h3>
+
+            <button class="btn" id="enterWebsite">
+                Enter Our Little World ❤️
+            </button>
+
+        </div>
+
+    </div>
+</div>
+
+<!-- NAVIGATION -->
+
+<nav>
+
+    <a href="#home" class="logo">For Aaishu ❤️</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        ☰
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#letter">Letter</a></li>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#memories">Memories</a></li>
+        <li><a href="#reasons">Little Things</a></li>
+        <li><a href="#wishes">Wishes</a></li>
+        <li><a href="#final">Forever</a></li>
+    </ul>
+
+</nav>
+
+<!-- HOME -->
+
+<section id="home">
+
+    <div class="section-content hero-content reveal">
+
+        <div class="hero-heart">❤️</div>
+
+        <p class="eyebrow">A WORLD MADE FOR YOU</p>
+
+        <h1>Hey, Aaishu Bachha!</h1>
+
+        <p>
+            Some people enter our lives and make everything
+            a little more beautiful.
+            <br>
+            For me, that person is you.
+        </p>
+
+        <a href="#letter" class="btn">Read My Letter 💌</a>
+
+    </div>
+
+</section>
+
+<!-- LETTER -->
+
+<section id="letter">
+
+    <div class="section-content reveal">
+
+        <p class="eyebrow">WORDS FROM MY HEART</p>
+
+        <h2 class="section-title">A Letter For You 💌</h2>
+
+        <div class="letter-card">
+
+            <p>My Dearest Aaishu Bachha,</p>
+
+            <p>
+                Sometimes words are not enough to explain
+                how much someone means to us.
+                But today, I want to try.
+            </p>
+
+            <p>
+                You have brought so many beautiful moments
+                into my life. Your presence makes ordinary
+                days feel special, and your happiness means
+                so much to me.
+            </p>
+
+            <p>
+                Thank you for being part of my journey.
+                I hope we keep growing, learning, laughing
+                and making memories together.
+            </p>
+
+            <p>
+                No matter how many pages I write,
+                there will always be more love left to express.
+                
+
+            </p>
+             <p>
+                
+                
+जब तिमीलाई देख्छु तब लाग्छ मेरो सबै हउ तिमी
+मेरो संसार हौं तिमी
+मेरो प्रेम हो तिमी
+म घमण्ड गर्ने एक मार्ग हौं तिमी
+मेरो मुटुको टुक्रा हो तिमी
+मेरो सास हौं तिमी
+मेरो प्राण हौं तिमी
+मेराे साहस हौं तिमी
+समग्रमा भनौं भने मेरो सबै थोक हौं तिमी
+तिमी बिना त लाग्छ मेरो संसार खल्लो छ
+तिमी बिना त लाग्छ मेरो जीवन एक्लो छ
+तिमी बिना त लाग्छ मेरो हरेक खुसी अधुरो छ
+किन थाहा छ?
+किन भने तिमी बिना म खुसी हुनै सक्दिनँ
+मलाई न ठूलो संसार चाहिएको छ
+न त मलाई कसैको चाहना छ
+मलाई त बस हरेक जन्म मा त्यही तिम्रो साथ चाहिएको छ
+त्यही तिम्रो साथ चाहिएको छ।।।।।
+            </p>
+
+            <p>
+                With lots of love, always. ❤️
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- STORY -->
+
+<section id="story">
+
+    <div class="section-content reveal">
+
+        <p class="eyebrow">WHERE IT ALL STARTED</p>
+
+        <h2 class="section-title">Our Little Story</h2>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+
+                <h3>29th Ashar 2081 🌹</h3>
+
+                <p>
+                    The first time I saw you was our +2 orientation.
+                    You were wearing a one-piece dress and a coat.
+                    A beautiful first sight that I will always remember.
+                </p>
+
+            </div>
+
+            <div class="timeline-item">
+
+                <h3>2nd Bhadra 2081 ❤️</h3>
+
+                <p>
+                    The day we finally got into a relationship.
+                    The beginning of our beautiful journey together.
+                </p>
+
+            </div>
+
+            <div class="timeline-item">
+
+                <h3>Every Day After That ✨</h3>
+
+                <p>
+                    More conversations, more memories,
+                    more laughter and more reasons to love you.
+                </p>
+
+
+            </div>
+            <div class="timeline-item">
+
+                <h3>IN SCHOOL ✨</h3>
+
+                <p>
+                   I never used to get absent in school because
+                   i always want to see you and make you feel safe.
+                </p>
+
+
+            </div>
+            <div class="timeline-item">
+
+                <h3>Our Beautiful memory</h3>
+
+                <p>
+                   watching you from class door and making eye contact with you.
+                It will always be my best memory. 
+                </p>
+
+
+            </div>
+            <div class="timeline-item">
+
+                <h3>Looking at you</h3>
+
+                <p>
+                    I only used to come to school to look at you.
+                    everywhere in school i always looked for you.
+                    Even while going home i used to stay in gate so that you'll not get alone until 
+                    your brother come to pick you.
+                </p>
+
+
+            </div>
+
+            <div class="timeline-item">
+
+                <h3>Our Future 🌙</h3>
+
+                <p>
+                    More beautiful moments waiting to be created.
+                    I hope we keep making our story more special.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- MEMORIES -->
+
+<section id="memories">
+
+    <div class="section-content reveal">
+
+        <p class="eyebrow">OUR PRECIOUS MOMENTS</p>
+
+        <h2 class="section-title">A Book Full Of Memories 📖</h2>
+
+        <p class="section-text">
+            Every picture holds a memory.
+            Every memory holds a little piece of our story.
+        </p>
+
+        <div class="book-area">
+
+            <div class="photo-book" id="photoBook">
+
+                <div class="book-cover" id="bookCover">
+
+                    <span>❤️</span>
+
+                    <h2>Our Memories</h2>
+
+                    <p>Click to open our little book ✨</p>
+
+                </div>
+
+                <div class="book-page" id="bookPage">
+
+                    <img
+                        id="bookPhoto"
+                        class="book-photo"
+                        src="./img 1.jpg"
+                        alt="Our memory"
+                    >
+
+                    <p class="photo-caption" id="captionText">
+                        A beautiful memory ❤️
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="book-controls">
+
+            <button id="prevPage">← Previous</button>
+
+            <span class="page-number" id="pageNumber">1 / 25</span>
+
+            <button id="nextPage">Next →</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- LITTLE THINGS -->
+
+<section id="reasons">
+
+    <div class="section-content reveal">
+
+        <p class="eyebrow">THE LITTLE THINGS MATTER</p>
+
+        <h2 class="section-title">Things I Adore About You ❤️</h2>
+
+        <div class="reasons-grid">
+
+            <div class="reason-card">
+
+                <span>😊</span>
+
+                <h3>Your Smile</h3>
+
+                <p>
+                    Your smile can make an ordinary moment
+                    feel beautiful.
+                </p>
+
+            </div>
+
+            <div class="reason-card">
+
+                <span>💗</span>
+
+                <h3>Your Kindness</h3>
+
+                <p>
+                    The little ways you care make you
+                    so special.
+                </p>
+
+            </div>
+
+            <div class="reason-card">
+
+                <span>✨</span>
+
+                <h3>Your Presence</h3>
+
+                <p>
+                    Even simple moments become memories
+                    when we share them.
+                </p>
+
+            </div>
+
+            <div class="reason-card">
+
+                <span>🌷</span>
+
+                <h3>Being Yourself</h3>
+
+                <p>
+                    There is something wonderful about
+                    the person you are.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- WISHES -->
+
+<section id="wishes">
+
+    <div class="section-content reveal">
+
+        <p class="eyebrow">A WISH FROM MY HEART</p>
+
+        <h2 class="section-title">For All Our Tomorrows 🌙</h2>
+
+        <div class="wish-box">
+
+            <p>
+                I wish for your happiness, your success,
+                your peace and all the beautiful things
+                life has waiting for you.
+            </p>
+
+            <p>
+                I hope we always support each other,
+                celebrate each other's achievements
+                and face life's challenges with understanding.
+            </p>
+
+            <p>
+                May our journey be filled with laughter,
+                unforgettable memories and countless reasons
+                to smile.
+            </p>
+
+            <h3 style="color:#f0a8c4; margin-top:25px;">
+                Here's to us and all the beautiful days ahead. ❤️
+            </h3>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FINAL -->
+
+<section id="final">
+
+    <div class="section-content reveal">
+
+        <div class="final-heart">❤️</div>
+
+        <p class="eyebrow">ONE LAST THING</p>
+
+        <h2 class="final-title">I Choose You.</h2>
+
+        <p class="section-text">
+            I loved you then.
+            I love you today.
+            And I will keep loving you more and more
+            with every passing day.
+        </p>
+
+        <button class="btn" id="celebrateBtn">
+            A Little Celebration 🎉
+        </button>
+
+        <p style="color:#f0a8c4; margin-top:30px;">
+            Forever with lots of love. 🌹
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+    Made with love, just for Aaishu Bachha ❤️
+</footer>
+
+<script>
+
+/* =================================
+   ROMANTIC INTRO INTERACTION
+================================= */
+
+const acceptRose = document.getElementById("acceptRose");
+const loveStory = document.getElementById("loveStory");
+const enterWebsite = document.getElementById("enterWebsite");
+const loveIntro = document.getElementById("loveIntro");
+
+acceptRose.addEventListener("click", function() {
+
+    loveStory.classList.add("show");
+
+    acceptRose.style.display = "none";
+
+    createCelebration(18);
+
+});
+
+enterWebsite.addEventListener("click", function() {
+
+    loveIntro.classList.add("hide");
+
+    setTimeout(() => {
+        document.getElementById("home").scrollIntoView({
+            behavior: "smooth"
+        });
+    }, 500);
+
+});
+
+/* =================================
+   BACKGROUND STARS
+================================= */
+
+const starsContainer = document.getElementById("stars");
+
+for (let i = 0; i < 65; i++) {
+
+    const star = document.createElement("span");
+
+    star.className = "star";
+
+    const size = Math.random() * 3 + 1;
+
+    star.style.width = size + "px";
+    star.style.height = size + "px";
+
+    star.style.left = Math.random() * 100 + "%";
+    star.style.top = Math.random() * 100 + "%";
+
+    star.style.animationDelay = Math.random() * 3 + "s";
+
+    starsContainer.appendChild(star);
+
+}
+
+/* =================================
+   MOBILE NAVIGATION
+================================= */
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+
+    const isOpen = navLinks.classList.toggle("show");
+
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        navLinks.classList.remove("show");
+        menuToggle.textContent = "☰";
+        menuToggle.setAttribute("aria-expanded", "false");
+
+    });
+
+});
+
+/* =================================
+   INTERACTIVE PHOTO BOOK
+================================= */
+
+const memories = [
+
+    "The beginning of something beautiful ❤️",
+    "A moment worth remembering 🌷",
+    "One of my favourite memories ✨",
+    "A beautiful day together 💗",
+    "Smiles that I never want to forget 😊",
+    "Little moments, big happiness 🌙",
+    "A memory close to my heart ❤️",
+    "Every picture tells a story 📖",
+    "Our special little world 🌸",
+    "Happiness looks like this 💕",
+    "One more beautiful memory 🌹",
+    "Moments that mean everything ✨",
+    "A day to remember forever 💗",
+    "A smile worth a thousand words 😊",
+    "Our journey continues ❤️",
+    "A little piece of happiness 🌷",
+    "Memories made with love 💕",
+    "Another page of our story 📖",
+    "The moments I treasure 🌙",
+    "A special memory with you ❤️",
+    "More reasons to smile ✨",
+    "A beautiful chapter 🌸",
+    "Forever in my memories 💗",
+    "One of many favourite moments 🌹",
+    "And our story goes on... ❤️"
+
+];
+
+/* IMAGE FILENAMES — IMG 2, IMG 8 AND IMG 10 EXCLUDED */
+
+const imageNames = [
+    "img 1.jpg",
+    "img 3.jpg",
+    "img 4.jpg",
+    "img 5.jpg",
+    "img 6.jpg",
+    "img 7.jpg",
+    "img 9.jpg",
+    "img 11.jpg",
+    "img 12.jpg",
+    "img 13.jpg",
+    "img 14.jpg",
+    "img 15.jpg",
+    "img 16.jpg",
+    "img 17.jpg",
+    "img 18.jpg",
+    "img 19.jpg",
+    "img 20.jpg",
+    "img 21.jpg",
+    "img 22.jpg",
+    "img 23.jpg",
+    "img 24.jpg",
+    "img 25.jpg",
+    "img 26.jpg",
+    "img 27.jpg",
+    "img 28.jpg"
+];
+
+let currentPhoto = 0;
+
+const bookCover = document.getElementById("bookCover");
+const bookPhoto = document.getElementById("bookPhoto");
+const captionText = document.getElementById("captionText");
+const pageNumber = document.getElementById("pageNumber");
+
+let bookOpened = false;
+
+bookCover.addEventListener("click", openBook);
+
+function openBook() {
+
+    if (bookOpened) return;
+
+    bookOpened = true;
+
+    bookCover.classList.add("open");
+
+    updatePhoto();
+
+}
+
+function updatePhoto() {
+
+    const newImage = new Image();
+
+    newImage.onload = () => {
+        bookPhoto.src = newImage.src;
+    };
+
+    newImage.onerror = () => {
+        bookPhoto.alt = "Photo not found: " + imageNames[currentPhoto];
+    };
+
+    newImage.src = "./" + imageNames[currentPhoto];
+
+    captionText.textContent = memories[currentPhoto];
+
+    pageNumber.textContent =
+        (currentPhoto + 1) + " / " + memories.length;
+
+}
+
+function nextPhoto() {
+
+    if (!bookOpened) {
+        openBook();
+        return;
+    }
+
+    currentPhoto = (currentPhoto + 1) % memories.length;
+
+    updatePhoto();
+
+}
+
+function previousPhoto() {
+
+    if (!bookOpened) {
+        openBook();
+        return;
+    }
+
+    currentPhoto =
+        (currentPhoto - 1 + memories.length) % memories.length;
+
+    updatePhoto();
+
+}
+
+document.getElementById("nextPage")
+    .addEventListener("click", nextPhoto);
+
+document.getElementById("prevPage")
+    .addEventListener("click", previousPhoto);
+
+/* PRELOAD PHOTO IMAGES */
+
+imageNames.forEach(name => {
+
+    const image = new Image();
+
+    image.src = "./" + name;
+
+});
+
+/* SWIPE SUPPORT */
+
+let touchStartX = 0;
+let touchEndX = 0;
+
+const photoBook = document.getElementById("photoBook");
+
+photoBook.addEventListener("touchstart", event => {
+
+    touchStartX = event.changedTouches[0].screenX;
+
+}, { passive: true });
+
+photoBook.addEventListener("touchend", event => {
+
+    touchEndX = event.changedTouches[0].screenX;
+
+    const distance = touchEndX - touchStartX;
+
+    if (Math.abs(distance) < 45) return;
+
+    if (distance < 0) {
+        nextPhoto();
+    } else {
+        previousPhoto();
+    }
+
+}, { passive: true });
+
+/* KEYBOARD PHOTO NAVIGATION */
+
+document.addEventListener("keydown", event => {
+
+    if (!bookOpened || !loveIntro.classList.contains("hide")) return;
+
+    if (event.key === "ArrowRight") nextPhoto();
+
+    if (event.key === "ArrowLeft") previousPhoto();
+
+});
+
+/* =================================
+   SCROLL REVEAL ANIMATIONS
+================================= */
+
+const revealObserver = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+            entry.target.classList.add("visible");
+
+            revealObserver.unobserve(entry.target);
+
+        }
+
+    });
+
+}, {
+    threshold: 0.15
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+
+    revealObserver.observe(element);
+
+});
+
+/* =================================
+   ACTIVE NAVIGATION
+================================= */
+
+const sections = document.querySelectorAll("section");
+
+const sectionObserver = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+            document.querySelectorAll(".nav-links a").forEach(link => {
+
+                link.classList.remove("active");
+
+                if (link.getAttribute("href") ===
+                    "#" + entry.target.id) {
+
+                    link.classList.add("active");
+
+                }
+
+            });
+
+        }
+
+    });
+
+}, {
+    threshold: 0.4
+});
+
+sections.forEach(section => {
+
+    sectionObserver.observe(section);
+
+});
+
+/* =================================
+   CELEBRATION ANIMATION
+================================= */
+
+function createCelebration(amount = 35) {
+
+    const symbols = ["❤️", "🌹", "✨", "💗", "💕", "🌸"];
+
+    for (let i = 0; i < amount; i++) {
+
+        setTimeout(() => {
+
+            const particle = document.createElement("span");
+
+            particle.className = "particle";
+
+            particle.textContent =
+                symbols[Math.floor(Math.random() * symbols.length)];
+
+            particle.style.left = Math.random() * 100 + "vw";
+            particle.style.top = (55 + Math.random() * 35) + "vh";
+
+            particle.style.animationDuration =
+                (1.5 + Math.random() * 1.5) + "s";
+
+            document.body.appendChild(particle);
+
+            setTimeout(() => particle.remove(), 3200);
+
+        }, i * 35);
+
+    }
+
+}
+
+document.getElementById("celebrateBtn")
+    .addEventListener("click", () => {
+
+        createCelebration(60);
+
+    });
+
+</script>
+
+</body>
+</html>
